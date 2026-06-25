@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a Quote - Siltawe Import and Export</title>
+  <meta name="description" content="Use our interactive trade quote generator to get custom estimates for coffee exports, steel bar imports, customs clearance, and container shipping.">
+  <meta name="keywords" content="Siltawe quote, import export estimate, coffee cargo shipping cost, transit logistics rates">
+  
+  <!-- FontAwesome 6 CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Top Bar Contacts -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-content">
+        <div class="top-info">
+          <span><i class="fas fa-phone-alt"></i> +251 11 123 4567</span>
+          <span><i class="fas fa-envelope"></i> info@siltaweimpex.com</span>
+          <span><i class="fas fa-map-marker-alt"></i> Churchill Avenue, Addis Ababa, Ethiopia</span>
+        </div>
+        <div class="top-socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header>
+    <div class="container">
+      <div class="nav-container">
+        <a href="../index.html" class="logo" id="header-logo-link">
+          <img src="../assets/images/logo/logo.png" alt="Siltawe Logo">
+        </a>
+                <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="../about/index.html" class="nav-link">About Us</a></li>
+          <li><a href="../services/index.html" class="nav-link">Services</a></li>
+          <li><a href="../products/index.html" class="nav-link">Products</a></li>
+          <li><a href="../news/index.html" class="nav-link">News</a></li>
+          <li><a href="../contact/index.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="index.html" class="header-btn">Request a Quote</a>
+        <button class="mobile-toggle" aria-label="Toggle Navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="drawer-overlay"></div>
+  <div class="mobile-nav-drawer">
+    <button class="drawer-close" aria-label="Close Mobile Navigation">
+      <i class="fas fa-times"></i>
+    </button>
+        <ul class="drawer-menu">
+      <li><a href="../index.html" class="drawer-link">Home</a></li>
+      <li><a href="../about/index.html" class="drawer-link">About Us</a></li>
+      <li><a href="../services/index.html" class="drawer-link">Services</a></li>
+      <li><a href="../products/index.html" class="drawer-link">Products</a></li>
+      <li><a href="../news/index.html" class="drawer-link">News</a></li>
+      <li><a href="../faq/index.html" class="drawer-link">FAQs</a></li>
+      <li><a href="../contact/index.html" class="drawer-link">Contact Us</a></li>
+    </ul>
+    <a href="index.html" class="btn-premium" style="text-align: center; font-size: 14px;">Request Quote</a>
+  </div>
+
+  <!-- Dynamic Page Header -->
+  <section class="page-header" style="background-image: linear-gradient(135deg, rgba(9, 11, 14, 0.95) 30%, rgba(14, 62, 43, 0.7) 100%), url('../assets/images/banners/cargo.png');">
+    <div class="container">
+      <h1>Custom Quote Wizard</h1>
+      <ul class="breadcrumb">
+        <li><a href="../index.html">Home</a></li>
+        <li class="breadcrumb-separator"><i class="fas fa-chevron-right"></i></li>
+        <li class="active">Request a Quote</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Quote Generator Wizard Section -->
+  <section id="quote-wizard-section">
+    <div class="container" style="max-width: 900px;">
+      
+      <!-- Wizard Progress Indicators -->
+      <div class="quote-steps-indicators">
+        <div class="quote-indicator-bar" id="quote-indicator-bar"></div>
+        <div class="step-indicator active">1</div>
+        <div class="step-indicator">2</div>
+        <div class="step-indicator">3</div>
+      </div>
+
+      <!-- Main Form Wrapper Card -->
+      <div class="quote-wizard-card">
+        <form id="quote-wizard-form">
+          <input type="hidden" name="service_category" id="selected-service" value="" required>
+
+          <!-- Step 1: Select Service Category -->
+          <div class="wizard-step active">
+            <h3 class="step-title">1. Select Your Service Category</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 30px;">Choose the primary trade or operational field you wish to get an estimation for:</p>
+            
+            <div class="quote-choices-grid">
+              
+              <!-- Choice 1: Exports -->
+              <div class="choice-box" data-value="Agricultural Exports">
+                <div class="choice-icon"><i class="fas fa-seedling"></i></div>
+                <div class="choice-label">Agricultural Exports</div>
+                <p style="font-size: 12px; color: var(--text-secondary); margin-top: 10px;">Export coffee, oilseeds, spices, or pulses.</p>
+              </div>
+
+              <!-- Choice 2: Imports -->
+              <div class="choice-box" data-value="Industrial Imports">
+                <div class="choice-icon"><i class="fas fa-industry"></i></div>
+                <div class="choice-label">Industrial Imports</div>
+                <p style="font-size: 12px; color: var(--text-secondary); margin-top: 10px;">Import deformed steel bars, wire rods, or truck tyres.</p>
+              </div>
+
+              <!-- Choice 3: Logistics -->
+              <div class="choice-box" data-value="Transit Logistics">
+                <div class="choice-icon"><i class="fas fa-truck"></i></div>
+                <div class="choice-label">Transit Logistics</div>
+                <p style="font-size: 12px; color: var(--text-secondary); margin-top: 10px;">Djibouti clearing, border declarations, and freight transport.</p>
+              </div>
+
+            </div>
+
+            <div class="wizard-buttons" style="justify-content: flex-end;">
+              <button type="button" class="btn-premium next-step">Next Step <i class="fas fa-arrow-right" style="margin-left: 8px;"></i></button>
+            </div>
+          </div>
+
+          <!-- Step 2: Specific Requirements -->
+          <div class="wizard-step">
+            <h3 class="step-title">2. Detail Your Requirements</h3>
+            
+            <div class="row">
+              <div class="col-md-6 form-group">
+                <label for="quote-item-name" class="form-label">Item / Service Details *</label>
+                <input type="text" id="quote-item-name" class="form-control" placeholder="E.g. Humera sesame seeds, 20mm rebar, transit cargo" required>
+              </div>
+              <div class="col-md-6 form-group">
+                <label for="quote-quantity" class="form-label">Estimated Volume / Quantity *</label>
+                <input type="text" id="quote-quantity" class="form-control" placeholder="E.g. 50 Metric Tons, 5 Container loads" required>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-md-6 form-group">
+                <label for="quote-schedule" class="form-label">Desired Shipping Schedule *</label>
+                <select id="quote-schedule" class="form-control" required style="background: rgba(22, 27, 34, 0.9);">
+                  <option value="">-- Select Timeline --</option>
+                  <option value="Urgent (Within 1 Month)">Urgent (Within 1 Month)</option>
+                  <option value="Medium (1 to 3 Months)">Medium (1 to 3 Months)</option>
+                  <option value="Long Term (Ongoing Contract)">Long Term (Ongoing Contract)</option>
+                  <option value="General Inquiry Only">General Inquiry Only</option>
+                </select>
+              </div>
+              <div class="col-md-6 form-group">
+                <label for="quote-destination" class="form-label">Origin / Destination Port *</label>
+                <input type="text" id="quote-destination" class="form-control" placeholder="E.g. Port of Rotterdam, Djibouti to Mojo Dry Port" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="quote-specs" class="form-label">Custom Specifications & Remarks</label>
+              <textarea id="quote-specs" class="form-control" placeholder="Provide details like organic certificates, cargo dimensions, grade levels, packaging preferences..."></textarea>
+            </div>
+
+            <div class="wizard-buttons">
+              <button type="button" class="btn-secondary-outline prev-step"><i class="fas fa-arrow-left" style="margin-right: 8px;"></i> Previous</button>
+              <button type="button" class="btn-premium next-step">Next Step <i class="fas fa-arrow-right" style="margin-left: 8px;"></i></button>
+            </div>
+          </div>
+
+          <!-- Step 3: Contact & Company Coordinates -->
+          <div class="wizard-step">
+            <h3 class="step-title">3. Contact & Company Details</h3>
+            
+            <div class="row">
+              <div class="col-md-6 form-group">
+                <label for="quote-name" class="form-label">Contact Person Name *</label>
+                <input type="text" id="quote-name" class="form-control" placeholder="Full name" required>
+              </div>
+              <div class="col-md-6 form-group">
+                <label for="quote-company" class="form-label">Company Name *</label>
+                <input type="text" id="quote-company" class="form-control" placeholder="E.g. Horizon Roasters Ltd" required>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-md-6 form-group">
+                <label for="quote-email" class="form-label">Business Email Address *</label>
+                <input type="email" id="quote-email" class="form-control" placeholder="name@company.com" required>
+              </div>
+              <div class="col-md-6 form-group">
+                <label for="quote-phone" class="form-label">Telephone Number *</label>
+                <input type="tel" id="quote-phone" class="form-control" placeholder="E.g. +1 (555) 000-0000" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="quote-country" class="form-label">Business Country Location *</label>
+              <input type="text" id="quote-country" class="form-control" placeholder="E.g. Germany, Japan, Ethiopia" required>
+            </div>
+
+            <div class="wizard-buttons">
+              <button type="button" class="btn-secondary-outline prev-step"><i class="fas fa-arrow-left" style="margin-right: 8px;"></i> Previous</button>
+              <button type="submit" class="btn-premium">Submit Request <i class="fas fa-check-circle" style="margin-left: 8px;"></i></button>
+            </div>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- About Column -->
+        <div class="footer-col">
+          <a href="../index.html" class="logo">
+            <img src="../assets/images/logo/logo.png" alt="Siltawe Logo" style="height: 45px;">
+          </a>
+          <p class="footer-desc">
+            Siltawe Import & Export is a premier trading house based in Addis Ababa, Ethiopia, supporting businesses through robust logistics and quality agricultural goods.
+          </p>
+          <div class="top-socials" style="justify-content: flex-start; gap: 15px;">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="../about/index.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="../services/index.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            <li><a href="../products/index.html"><i class="fas fa-chevron-right"></i> Products</a></li>
+            <li><a href="../news/index.html"><i class="fas fa-chevron-right"></i> News</a></li>
+            <li><a href="../faq/index.html"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+            <li><a href="../contact/index.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Column -->
+        <div class="footer-col">
+          <h4>Primary Services</h4>
+          <ul class="footer-links">
+            <li><a href="../services/index.html"><i class="fas fa-chevron-right"></i> Coffee Exportation</a></li>
+            <li><a href="../services/index.html"><i class="fas fa-chevron-right"></i> Construction Steel</a></li>
+            <li><a href="../services/index.html"><i class="fas fa-chevron-right"></i> Commercial Tyres</a></li>
+            <li><a href="../services/index.html"><i class="fas fa-chevron-right"></i> Transit Logistics</a></li>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Request Quote</a></li>
+          </ul>
+        </div>
+
+        <!-- Contacts Column -->
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <ul class="footer-contact-info">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Churchill Avenue, Silte Tower, 4th Floor, Addis Ababa, Ethiopia</span>
+            </li>
+            <li>
+              <i class="fas fa-phone-alt"></i>
+              <span>+251 11 123 4567<br>+251 911 123 456</span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span>info@siltaweimpex.com<br>sales@siltaweimpex.com</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Siltawe Import & Export. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" aria-label="Scroll back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Floating Action Buttons -->
+  <div class="floating-actions">
+    <a href="https://t.me/siltaweimpex" target="_blank" class="floating-btn telegram" aria-label="Contact us on Telegram">
+      <i class="fab fa-telegram-plane"></i>
+    </a>
+    <a href="https://wa.me/251911123456" target="_blank" class="floating-btn whatsapp" aria-label="Contact us on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
